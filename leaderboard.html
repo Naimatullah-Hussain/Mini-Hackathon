@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HelpHub AI | Leaderboard</title>
+
+    <!-- Professional Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+        rel="stylesheet" />
+
+    <!-- Link to your identical CSS file -->
+    <link rel="stylesheet" href="/CSS/leaderboard.css" />
+    <script defer src="leaderboard.js"></script>
+</head>
+
+<body data-page="leaderboard">
+    <div class="site-shell">
+        <header class="topbar">
+            <div class="container nav">
+                <a class="brand" href="index.html">
+                    <span class="brand-badge">H</span>
+                    <span>HelpHub AI</span>
+                </a>
+                <nav class="nav-links">
+                    <a href="Dashboard.html">Dashboard</a>
+                    <a href="explore.html">Explore</a>
+                    <!-- Active link state -->
+                    <a data-nav="leaderboard" href="leaderboard.html" class="active">Leaderboard</a>
+                </nav>
+            </div>
+        </header>
+
+        <main class="container">
+            <!-- Hero Section -->
+            <section class="page-hero">
+                <div class="panel">
+                    <p class="eyebrow">Leaderboard</p>
+                    <h1 style="font-size: clamp(2.2rem, 4vw, 4rem);">Recognize the people who keep the community moving.
+                    </h1>
+                    <p>Trust score, contribution count, and badges create visible momentum for reliable helpers.</p>
+                </div>
+            </section>
+
+            <!-- Leaderboard Grid -->
+            <section class="leader-grid section">
+                <!-- Left: Rankings -->
+                <div class="panel">
+                    <p class="section-kicker">Top helpers</p>
+                    <h2>Rankings</h2>
+                    <!-- Target for JavaScript data injection -->
+                    <div class="rank-list" data-rank-list></div>
+                </div>
+
+                <!-- Right: Badge Info -->
+                <div class="panel">
+                    <p class="section-kicker">Badge system</p>
+                    <h2>Trust and achievement</h2>
+                    <!-- Target for JavaScript badge injection -->
+                    <div class="stack" data-badge-showcase></div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="container">
+                Community Reputation & Trust Signals - HelpHub AI 2026.
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>
